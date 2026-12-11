@@ -1,4 +1,13 @@
-# JavaFX · 15 demostraciones
+# JavaFX · Curso completo de Desarrollo de Interfaces
+
+## Material organizado
+
+- [Apuntes de las 15 sesiones, planificación y rúbricas](apuntes/README.md)
+- [58 fragmentos de código del manual](mini-ejemplos/README.md)
+- [15 proyectos independientes de ejemplo](ejemplos-individuales/README.md)
+- [Proyecto general con menú de demostraciones](#ejecución)
+
+## Ejecución
 
 JDK 21, Maven. Abre esta carpeta en NetBeans o ejecuta `mvn clean javafx:run`. Cada botón abre una sesión en su propia ventana. `mvn clean test` comprueba el modelo de la sesión 14.
 

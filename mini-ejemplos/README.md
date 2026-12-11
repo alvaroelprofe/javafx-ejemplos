@@ -1,0 +1,62 @@
+# Los 58 fragmentos del manual
+
+Cada archivo contiene el código y su explicación. Para ejecutarlo en contexto, abre el proyecto individual de la sesión.
+
+- [01. Primera ventana](01.md) — sesión 1
+- [02. Layout que aprovecha el espacio](02.md) — sesión 1
+- [03. Un control que modifica un modelo](03.md) — sesión 1
+- [04. Ventanas y diálogos](04.md) — sesión 1
+- [05. Selección y doble clic](05.md) — sesión 2
+- [06. Coordenadas fiables para mover un hijo](06.md) — sesión 2
+- [07. Arrastrar sin que el objeto salte](07.md) — sesión 2
+- [08. Hover y menú contextual](08.md) — sesión 2
+- [09. Movimiento discreto](09.md) — sesión 3
+- [10. Filtro para Escape](10.md) — sesión 3
+- [11. Aceleradores de escena](11.md) — sesión 3
+- [12. Propiedad y listener](12.md) — sesión 4
+- [13. Binding unidireccional](13.md) — sesión 4
+- [14. Vincular un slider](14.md) — sesión 4
+- [15. Cálculo reactivo con varias propiedades](15.md) — sesión 4
+- [16. Lista observable](16.md) — sesión 4
+- [17. Registro de teclas activas](17.md) — sesión 5
+- [18. Bucle con tiempo real](18.md) — sesión 5
+- [19. Movimiento diagonal normalizado](19.md) — sesión 5
+- [20. Física de conducción arcade](20.md) — sesión 5
+- [21. Colisión y resolución](21.md) — sesión 6
+- [22. Colisión circular](22.md) — sesión 6
+- [23. Animación de una propiedad](23.md) — sesión 6
+- [24. Transiciones combinadas](24.md) — sesión 6
+- [25. FXML mínimo](25.md) — sesión 7
+- [26. Cargar una vista](26.md) — sesión 7
+- [27. Campos y ciclo de vida](27.md) — sesión 7
+- [28. Tema externo](28.md) — sesión 8
+- [29. TableView tipada](29.md) — sesión 8
+- [30. Filtrar sin destruir los datos](30.md) — sesión 8
+- [31. Personalizar una celda](31.md) — sesión 8
+- [32. Iniciar una transferencia](32.md) — sesión 9
+- [33. Aceptar únicamente destinos válidos](33.md) — sesión 9
+- [34. Modificar el modelo una sola vez](34.md) — sesión 9
+- [35. Realimentación al usuario](35.md) — sesión 9
+- [36. Redibujar desde el modelo](36.md) — sesión 10
+- [37. Pintar un trazo continuo](37.md) — sesión 10
+- [38. Encontrar el punto más cercano](38.md) — sesión 10
+- [39. Longitud de un polígono cerrado](39.md) — sesión 10
+- [40. Conversión inversa](40.md) — sesión 11
+- [41. Zoom que conserva el punto bajo el cursor](41.md) — sesión 11
+- [42. Deshacer y rehacer con instantáneas](42.md) — sesión 11
+- [43. Gráfico de distancias](43.md) — sesión 11
+- [44. Elegir un archivo](44.md) — sesión 12
+- [45. Task con resultado independiente](45.md) — sesión 12
+- [46. Lanzar y observar la tarea](46.md) — sesión 12
+- [47. Volver al hilo gráfico](47.md) — sesión 12
+- [48. API de un componente](48.md) — sesión 13
+- [49. Enlace de una propiedad visual](49.md) — sesión 13
+- [50. Evento semántico propio](50.md) — sesión 13
+- [51. JUnit para un límite](51.md) — sesión 14
+- [52. Pedido que se completa una vez](52.md) — sesión 14
+- [53. Patrón de prueba gráfica (orientativo TestFX)](53.md) — sesión 14
+- [54. Reloj discreto de simulación](54.md) — sesión 14
+- [55. Leer un recurso](55.md) — sesión 15
+- [56. Declaración modular básica](56.md) — sesión 15
+- [57. Ejemplo de empaquetado no modular](57.md) — sesión 15
+- [58. Compilación y entrega](58.md) — sesión 15
