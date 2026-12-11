@@ -1,0 +1,27 @@
+name: Compilar ejemplos individuales
+on:
+  push:
+    paths:
+      - 'ejemplos-individuales/**'
+      - '.github/workflows/ejemplos-individuales.yml'
+  pull_request:
+    paths:
+      - 'ejemplos-individuales/**'
+      - '.github/workflows/ejemplos-individuales.yml'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        example: ['01-domotica', '02-editor-figuras', '03-teclado-foco', '04-binding', '05-nave', '06-colisiones', '07-agenda-fxml', '08-tablas-css', '09-drag-drop', '10-paint', '11-zoom-pan', '12-task', '13-bateria', '14-junit', '15-distribucion']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: ejemplos-individuales/**/pom.xml
+      - run: mvn -B -f ejemplos-individuales/${{ matrix.example }}/pom.xml clean verify
