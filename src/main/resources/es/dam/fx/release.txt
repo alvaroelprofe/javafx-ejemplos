@@ -1,0 +1,4 @@
+JavaFX DI | versión 1.0
+mvn clean verify
+mvn javafx:run
+Para empaquetar un proyecto modular: configurar module-info.java y el mainClass modulo/clase; usar javafx:jlink. Para un instalador usar jpackage con los módulos y dependencias de la plataforma. Ver guía del profesor.
