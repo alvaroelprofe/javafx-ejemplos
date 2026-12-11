@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Vista filtrada y ordenada sin alterar la fuente. */
 public class Demo08 {
     public void show(Stage stage) throws Exception {
         record Game(String name, int score, String genre) {

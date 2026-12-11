@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Transferencia MOVE: eliminar origen únicamente cuando termina. */
 public class Demo09 {
     public void show(Stage stage) throws Exception {
         HBox root = new HBox(12);

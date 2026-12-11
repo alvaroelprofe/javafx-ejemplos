@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Cargar FXML y utilizar el controlador asociado. */
 public class Demo07 {
     public void show(Stage stage) throws Exception {
         Parent view = FXMLLoader.load(getClass().getResource("agenda.fxml"));

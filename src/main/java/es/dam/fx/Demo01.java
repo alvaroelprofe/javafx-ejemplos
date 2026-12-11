@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Panel de domótica: layout y eventos semánticos. */
 public class Demo01 {
     public void show(Stage stage) throws Exception {
         BooleanProperty luz = new SimpleBooleanProperty(false);

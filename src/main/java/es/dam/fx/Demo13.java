@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Componente Battery: propiedades públicas y presentación encapsulada. */
 public class Demo13 {
     public void show(Stage stage) throws Exception {
         Battery b = new Battery();

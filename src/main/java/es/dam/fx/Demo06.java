@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Listas de meteoritos y proyectiles: eliminar fuera de iteración original. */
 public class Demo06 {
     public void show(Stage stage) throws Exception {
         Pane area = new Pane();

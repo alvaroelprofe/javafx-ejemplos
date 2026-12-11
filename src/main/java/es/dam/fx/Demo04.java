@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Indicadores reactivos: el modelo cambia y la vista se actualiza. */
 public class Demo04 {
     public void show(Stage stage) throws Exception {
         DoubleProperty velocidad = new SimpleDoubleProperty(0), combustible = new SimpleDoubleProperty(100);

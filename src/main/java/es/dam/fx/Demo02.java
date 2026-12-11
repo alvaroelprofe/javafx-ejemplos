@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Editor de figuras: coordenadas locales, arrastre y menús. */
 public class Demo02 {
     public void show(Stage stage) throws Exception {
         Pane area = new Pane();

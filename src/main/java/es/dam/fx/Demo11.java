@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Escala y offset de vista: zoom anclado al cursor. */
 public class Demo11 {
     public void show(Stage stage) throws Exception {
         Canvas canvas = new Canvas(760, 470);

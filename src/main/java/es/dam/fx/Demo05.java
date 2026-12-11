@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** EnumSet y delta time: movimiento continuo, no repetición del SO. */
 public class Demo05 {
     public void show(Stage stage) throws Exception {
         Pane area = new Pane();

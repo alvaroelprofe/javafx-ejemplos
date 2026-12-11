@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Modelo Java independiente y pruebas JUnit. */
 public class Demo14 {
     public void show(Stage stage) throws Exception {
         CounterModel model = new CounterModel();

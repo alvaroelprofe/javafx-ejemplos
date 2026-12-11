@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Canvas: trazar segmentos entre eventos consecutivos. */
 public class Demo10 {
     public void show(Stage stage) throws Exception {
         Canvas canvas = new Canvas(730, 440);

@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Task: no tocar controles desde call(); callbacks en hilo FX. */
 public class Demo12 {
     public void show(Stage stage) throws Exception {
         Label info = new Label("Sin archivo");

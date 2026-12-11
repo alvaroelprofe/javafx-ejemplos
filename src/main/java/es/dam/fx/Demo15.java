@@ -23,6 +23,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.function.*;
 import java.util.stream.*;
+/** Recursos empaquetados y entrada no modular. */
 public class Demo15 {
     public void show(Stage stage) throws Exception {
         Label heading = new Label("Recursos dentro del JAR");
